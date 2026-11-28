@@ -9,17 +9,6 @@
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
     </style>
-    <style type="text/tailwindcss">
-        @theme {
-            --color-paper: #EDEFF2;
-            --color-ink: #14213D;
-            --color-panel: #0E1830;
-            --color-amber: #F2A900;
-            --color-mute: #5B6578;
-            --font-display: "Bricolage Grotesque", sans-serif;
-            --font-body: "Figtree", sans-serif;
-        }
-    </style>
 </head>
 
 <body class="bg-[#EDEFF2] text-[#14213D]">
@@ -169,18 +158,6 @@
             <p class="text-[#5B6578]">&copy;2026 Sreehari</p>
         </div>
     </footer>
-
-    <script>
-        const wave = document.getElementById('wave');
-        const count = Math.floor(window.innerWidth / 10); // each bar is 6px wide + 4px gap
-
-        for (let i = 0; i < count; i++) {
-            const bar = document.createElement('div');
-            bar.className = 'w-1.5 shrink-0 bg-[#3A4D7A]';
-            bar.style.height = (40 + Math.sin(i * 0.3) * 20 + Math.sin(i * 0.11) * 15) + 'px';
-            wave.appendChild(bar);
-        }
-    </script>
     <script src="./script.js"></script>
 
 </body>
